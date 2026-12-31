@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="MIT"
+[[mods]]
+modId="coco_combat"
+version="0.11.1"
+displayName="Coco’s Combat Mechanics"
+description="Uncapped K10 armor & magic-resistance engine, live in-inventory combat calculator, armor break guard, and zero-version-lock mod compatibility."
+displayTest="IGNORE_ALL_VERSION"
+[[dependencies.coco_combat]]
+modId="forge"
+mandatory=true
+versionRange="[47,48)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.coco_combat]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"

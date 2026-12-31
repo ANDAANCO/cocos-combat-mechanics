@@ -1,0 +1,46 @@
+{
+  "java": 17,
+  "forge": "1.20.1-47.4.20",
+  "libraries": {
+    "com/mojang/authlib/4.0.43/authlib-4.0.43.jar": "697043d19e0b84b04f011dbec1bec3d80c04d8c468e7e4c6b221c0183bc1c0ef",
+    "com/mojang/brigadier/1.1.8/brigadier-1.1.8.jar": "cf65afa612fffbe4dc976115dac0312f48b9c84b3ddaf58bec8018a9454440d7",
+    "org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.jar": "d919d904486c037f8d193412da0c92e22a9fa24230b9d67a57855c5c31c7e94e",
+    "com/mojang/datafixerupper/6.0.8/datafixerupper-6.0.8.jar": "6e38e9fc5404be7e45189aa14ca6058bc85df20d6760a212b6d48e666abf0fef",
+    "net/minecraftforge/eventbus/6.2.33/eventbus-6.2.33.jar": "c9c9aab0979e08a0489fc497ba433276648d5192608e53535bad881dfe14d712",
+    "it/unimi/dsi/fastutil/8.5.9/fastutil-8.5.9.jar": "9578bf2a1700cf20d21746a2ee89e57ba1abbd37fa9feda68ff5e9a28473a7f9",
+    "net/minecraftforge/fmlcore/1.20.1-47.4.20/fmlcore-1.20.1-47.4.20.jar": "d6e80ff86208e3d1a5d80425d1a45ee89c092322288bbf14c47cfb0b6d6c722c",
+    "net/minecraftforge/fmlloader/1.20.1-47.4.20/fmlloader-1.20.1-47.4.20.jar": "957191be01acc0ebdfb9bd7c69d2e33ce73677028425adbc6057040eab4866c6",
+    "net/minecraftforge/forge/1.20.1-47.4.20/forge-1.20.1-47.4.20-server.jar": "8936b063f89dbb10d1411769de1df72c130328072198f4863dde0a6b5ce218ca",
+    "net/minecraftforge/forge/1.20.1-47.4.20/forge-1.20.1-47.4.20-universal.jar": "3b203ea6105326b8a6d7bea8327c2793dbffbaa8e574c9c6626fe6d787591874",
+    "net/minecraftforge/forgespi/7.0.1/forgespi-7.0.1.jar": "2298eaba25d066afd9b329de7f75e7bf78ef47f3045e6ecb0e40428d875e4b84",
+    "com/google/guava/guava/31.1-jre/guava-31.1-jre.jar": "a42edc9cab792e39fe39bb94f3fca655ed157ff87a8af78e1d6ba5b07c4a00ab",
+    "net/minecraftforge/javafmllanguage/1.20.1-47.4.20/javafmllanguage-1.20.1-47.4.20.jar": "fb659dd963f14b2c34c2b935dcf1f7f40e8018c6900deaa9c673229893bb0218",
+    "org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar": "ca15a907e4d1f6b38cefed51d7df96a83347dcfb0bc8ced53111519e991d887d",
+    "net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar": "cba463381db0c98d6da71ab879c8eee4e66146cb1af5449cf1525f159f56bba2",
+    "org/slf4j/slf4j-api/2.0.1/slf4j-api-2.0.1.jar": "b36b99b8d99ea7857554d9b25dfdbd1fb25378c926f7b9e0249983c99335b2c4",
+    "org/ow2/asm/asm/9.9.1/asm-9.9.1.jar": "6f3828a215c920059a5efa2fb55c233d6c54ec5cadca99ce1b1bdd10077c7ddd",
+    "org/ow2/asm/asm-tree/9.9.1/asm-tree-9.9.1.jar": "0f3555096b720b820bbacab0b515589bee0200bee099bda14c561738ae837ba1",
+    "org/apache/maven/maven-artifact/3.8.5/maven-artifact-3.8.5.jar": "91172bc294d6eab02fc9f45f4ea01fd0e418962d128cf489abea7b6957d988ee",
+    "io/netty/netty-buffer/4.1.82.Final/netty-buffer-4.1.82.Final.jar": "a7ce7f6d8c1e82b044cd56765dab4338251596416de03b1f9a05d7402429c29d",
+    "io/netty/netty-common/4.1.82.Final/netty-common-4.1.82.Final.jar": "d5923db1cc68b26baf5368f1f76ec2c6100d12db8406c6de00eb6dbc08052550",
+    "io/netty/netty-transport/4.1.82.Final/netty-transport-4.1.82.Final.jar": "c210069be4ab4120f5ac7cb5e4a126d3a007e78a64fd44c9971220e013dbaef1",
+    "io/netty/netty-transport-classes-epoll/4.1.82.Final/netty-transport-classes-epoll-4.1.82.Final.jar": "73f827fca18870959b9581c6875130576e5de684cfb4e6f346f8c1c266840ba3",
+    "io/netty/netty-transport-native-epoll/4.1.82.Final/netty-transport-native-epoll-4.1.82.Final-linux-aarch_64.jar": "c9551f4622b4c44c9e7dc8c6dc17874b4ddb953a943f402740e64126180ee85e",
+    "io/netty/netty-transport-native-epoll/4.1.82.Final/netty-transport-native-epoll-4.1.82.Final-linux-x86_64.jar": "d4651f6082fb60f4218f100322de33e350184f5287900d163698298cf72ddbe7",
+    "io/netty/netty-transport-native-unix-common/4.1.82.Final/netty-transport-native-unix-common-4.1.82.Final.jar": "1096f16527a51dd5f44ced90636110a429cc7359a9a8a91db25000b747793429",
+    "net/minecraftforge/mergetool/1.1.5/mergetool-1.1.5-api.jar": "39d9a3d9277c1402b8e7b97f917ce278241cf1796312aec85b87f19a376dd99a"
+  },
+  "mods": {
+    "solcarrot-1.20.1-1.15.1.jar": "629d6744c8d856c51c74c66eba4c252c6d62d392dbaf5b24ea690cd8f081e679",
+    "touhoulittlemaid-1.5.3-forge+mc1.20.1.jar": "8c341567e57aa3c006f9fa85c7a5e3bc36a53b1cca4e3538c3db705eeeea1bbc",
+    "irons_spellbooks-1.20.1-3.16.4.jar": "fcb035bb4041d4d9b0288da31ee770535c51aa6fa1f79476428e50a116dba20c",
+    "aghanim-accessories-0.1.75.17.jar": "1cbc9a3ef856275b245b0324aba47e76df28d14e33c6ebfda61f54a26057f3a6",
+    "traveloptics-7.2.0-1.20.1.jar": "10d88807fbe2228c7d96c2b5f65fe19de627404911e9ea0feb4d1dc878179768",
+    "irons_lib-1.20.1-2.5.0.jar": "7b2e15ab14e7b17a45ed77600ff2cede5c132f00c1cddc1a46368f7b17043968",
+    "curios-forge-5.14.1+1.20.1.jar": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+    "geckolib-forge-1.20.1-4.8.4.jar": "4518779a31b6c2abb92c98b5ad17ef3d60177df68626bfc86c44de2764913c2b"
+  },
+  "srg": {
+    "forge-1.20.1-47.4.20-srg.jar": "8b5552005d0a9ef5481026ba687cac700866724f6aed1ad4723bfc148a9d4689"
+  }
+}

@@ -1,0 +1,10 @@
+# Keep the release's source and resource bytes intact on every checkout.
+* text=auto eol=lf
+/src/** -text
+/LICENSE -text
+*.png binary
+*.jpg binary
+*.md text eol=lf
+*.py text eol=lf
+*.txt text eol=lf
+*.tsv text eol=lf

@@ -1,0 +1,20 @@
+physical 80 0 0 0 0 0
+physical 80 20 0 0 0 0
+physical 80 20 0 8 0 0
+physical 80 20 0 8 2 3
+physical 80 60 0 0 0 0
+physical 1000 100 0 40 0 0
+physical 1000 100 0 40 5 14
+physical 1000 100 0 40 20 0
+physical 40 20 10 0 0 0
+physical 120 20 10 0 0 0
+physical 100 -20 0 0 0 0
+magic 20 20 0 0 0 0
+magic 20 50 0 0 0 0
+magic 100 75 0 0 0 0
+magic 20 110 0 0 0 0
+magic 1000 200 0 0 0 0
+magic 1000 200 0 0 0 0 0.75
+magic 100 -50 0 0 0 0
+physical 100 100.25 40.75 4 2 0
+magic 100 54.5 0 4 2 0
