@@ -2,7 +2,7 @@
 
 # 可可的战斗机制
 
-[English](README.md) · [下载 0.11.1 Beta](https://github.com/ANDAANCO/cocos-combat-mechanics/releases/tag/v0.11.1) · [从源码运行](BUILD.md) · [MIT 许可](LICENSE)
+**[直接下载 JAR · 0.11.1 Beta](https://github.com/ANDAANCO/cocos-combat-mechanics/releases/download/v0.11.1/coco-combat-0.11.1.jar)** · [English](README.md) · [发行说明](https://github.com/ANDAANCO/cocos-combat-mechanics/releases/tag/v0.11.1) · [从源码运行](BUILD.md) · [MIT 许可](LICENSE)
 
 适用于 **Minecraft 1.20.1、Forge 47 系列、Java 17**。服务端计算伤害，玩家可以在背包里试算每一击。命令行计算器可以脱离游戏运行。
 

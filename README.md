@@ -2,7 +2,7 @@
 
 # Coco’s Combat Mechanics
 
-[简体中文](README.zh-CN.md) · [Download 0.11.1 Beta](https://github.com/ANDAANCO/cocos-combat-mechanics/releases/tag/v0.11.1) · [Build from source](BUILD.md) · [MIT](LICENSE)
+**[Download JAR · 0.11.1 Beta](https://github.com/ANDAANCO/cocos-combat-mechanics/releases/download/v0.11.1/coco-combat-0.11.1.jar)** · [简体中文](README.zh-CN.md) · [Release notes](https://github.com/ANDAANCO/cocos-combat-mechanics/releases/tag/v0.11.1) · [Build from source](BUILD.md) · [MIT](LICENSE)
 
 **Minecraft 1.20.1 · Forge 47.x · Java 17** | Server-side damage calculation with an in-inventory preview and a standalone Java calculator.
 
